@@ -8,6 +8,13 @@ z rzeczywistej ewidencji. Data „dziś” w danych demonstracyjnych: 27.10.2026
 - Pole daty w przeglądarce testowej pokazuje format `mm/dd/yyyy` — na urządzeniu użytkownika format
   zależy od jego ustawień regionalnych.
 - Logo i banery: zob. [README](README.md#znaki-i-grafiki).
+- Stan: zrzuty wygenerowane 18.11.2026 dla wersji z ujednoliconym interfejsem panelu (UI.3), przed jej
+  scaleniem — do odbioru.
+- 10.12.2026: pełna galeria (jasny i ciemny motyw) uzupełniona o widoki kalendarza rocznego, wydarzenia łączonego
+  i importu kalendarza ze źródłem; ta wersja publiczna nadal pokazuje pierwszy ekran z 18.11.2026.
+- 15.12.2026: pełna galeria uzupełniona o widoki zgłoszeń klubu do zawodów i zgłoszenia zbiorczego (fikcyjny manager
+  klubu demo); 16.12.2026 zregenerowane po poprawkach odbioru warunkowego. Właściciel zgodził się na publikację tych
+  12 zrzutów — odebrane i opublikowane 21.12.2026 (sekcja „Przestrzeń klubu” poniżej).
 
 ## Strona publiczna
 
@@ -39,3 +46,40 @@ z rzeczywistej ewidencji. Data „dziś” w danych demonstracyjnych: 27.10.2026
 | **Licencje ŚlZPC**                               | ![Licencje — desktop](screenshots/admin-licenses-desktop.jpg)                    | ![Licencje — mobile](screenshots/admin-licenses-mobile.jpg)                    |
 | **Ustawienia ważności** — centralny termin roku  | ![Ustawienia ważności — desktop](screenshots/admin-license-settings-desktop.jpg) | ![Ustawienia ważności — mobile](screenshots/admin-license-settings-mobile.jpg) |
 | **Import osób** — wzór i wczytanie pliku         | ![Import osób — desktop](screenshots/admin-import-desktop.jpg)                   | ![Import osób — mobile](screenshots/admin-import-mobile.jpg)                   |
+
+### Panel szablonów kategorii (pełne strony, motyw jasny)
+
+Zrzuty wygenerowane 19.11.2026 na fikcyjnych szablonach demonstracyjnych, przed scaleniem — do odbioru.
+
+| Ekran                                | Desktop                                                                                                  | Mobile                                                                                                 |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **Szablony kategorii**               | ![Szablony kategorii — desktop](screenshots/admin-category-templates-desktop-light.jpg)                  | ![Szablony kategorii — mobile](screenshots/admin-category-templates-mobile-light.jpg)                  |
+| **Nowy szablon kategorii**           | ![Nowy szablon kategorii — desktop](screenshots/admin-category-template-create-desktop-light.jpg)        | ![Nowy szablon kategorii — mobile](screenshots/admin-category-template-create-mobile-light.jpg)        |
+| **Karta szablonu kategorii**         | ![Karta szablonu kategorii — desktop](screenshots/admin-category-template-show-desktop-light.jpg)        | ![Karta szablonu kategorii — mobile](screenshots/admin-category-template-show-mobile-light.jpg)        |
+| **Metody punktowania**               | ![Metody punktowania — desktop](screenshots/admin-scoring-methods-desktop-light.jpg)                     | ![Metody punktowania — mobile](screenshots/admin-scoring-methods-mobile-light.jpg)                     |
+| **Edytor wersji roboczej**           | ![Edytor wersji roboczej — desktop](screenshots/admin-category-template-editor-desktop-light.jpg)        | ![Edytor wersji roboczej — mobile](screenshots/admin-category-template-editor-mobile-light.jpg)        |
+| **Podgląd publikacji**               | ![Podgląd publikacji — desktop](screenshots/admin-category-template-publication-desktop-light.jpg)       | ![Podgląd publikacji — mobile](screenshots/admin-category-template-publication-mobile-light.jpg)       |
+| **Kategorie i klasyfikacje zawodów** | ![Kategorie i klasyfikacje zawodów — desktop](screenshots/admin-contest-configuration-desktop-light.jpg) | ![Kategorie i klasyfikacje zawodów — mobile](screenshots/admin-contest-configuration-mobile-light.jpg) |
+| **Korekta konfiguracji**             | ![Korekta konfiguracji — desktop](screenshots/admin-contest-correction-desktop-light.jpg)                | ![Korekta konfiguracji — mobile](screenshots/admin-contest-correction-mobile-light.jpg)                |
+| **Sprawdź zawodnika**                | ![Sprawdź zawodnika — desktop](screenshots/admin-contest-qualification-desktop-light.jpg)                | ![Sprawdź zawodnika — mobile](screenshots/admin-contest-qualification-mobile-light.jpg)                |
+
+## Przestrzeń klubu — zgłoszenia do zawodów (fikcyjny manager klubu demo)
+
+Zrzuty wygenerowane 16.12.2026 w sesji fikcyjnego managera klubu demo (wyłącznie uprawnienie do zgłoszeń). Okno
+zgłoszenia zbiorczego — zrzut widocznego ekranu; pozostałe — pełne strony.
+
+### Motyw jasny
+
+| Ekran                                                                | Desktop                                                                                         | Mobile                                                                                        |
+| -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| **Zgłoszenia klubu — lista zawodów** — zakładka „Otwarte zgłoszenia” | ![Zgłoszenia klubu — lista zawodów — desktop](screenshots/club-entries-index-desktop-light.jpg) | ![Zgłoszenia klubu — lista zawodów — mobile](screenshots/club-entries-index-mobile-light.jpg) |
+| **Zgłoszenia klubu do zawodów** — zawody w fazie zgłoszeń            | ![Zgłoszenia klubu do zawodów — desktop](screenshots/club-entries-contest-desktop-light.jpg)    | ![Zgłoszenia klubu do zawodów — mobile](screenshots/club-entries-contest-mobile-light.jpg)    |
+| **Zgłoszenie zbiorcze — podgląd** — okno po podglądzie bez zapisu    | ![Zgłoszenie zbiorcze — podgląd — desktop](screenshots/club-entries-bulk-desktop-light.jpg)     | ![Zgłoszenie zbiorcze — podgląd — mobile](screenshots/club-entries-bulk-mobile-light.jpg)     |
+
+### Motyw ciemny
+
+| Ekran                                                                | Desktop                                                                                        | Mobile                                                                                       |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| **Zgłoszenia klubu — lista zawodów** — zakładka „Otwarte zgłoszenia” | ![Zgłoszenia klubu — lista zawodów — desktop](screenshots/club-entries-index-desktop-dark.jpg) | ![Zgłoszenia klubu — lista zawodów — mobile](screenshots/club-entries-index-mobile-dark.jpg) |
+| **Zgłoszenia klubu do zawodów** — zawody w fazie zgłoszeń            | ![Zgłoszenia klubu do zawodów — desktop](screenshots/club-entries-contest-desktop-dark.jpg)    | ![Zgłoszenia klubu do zawodów — mobile](screenshots/club-entries-contest-mobile-dark.jpg)    |
+| **Zgłoszenie zbiorcze — podgląd** — okno po podglądzie bez zapisu    | ![Zgłoszenie zbiorcze — podgląd — desktop](screenshots/club-entries-bulk-desktop-dark.jpg)     | ![Zgłoszenie zbiorcze — podgląd — mobile](screenshots/club-entries-bulk-mobile-dark.jpg)     |
